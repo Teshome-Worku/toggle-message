@@ -1,0 +1,41 @@
+.message-toggle {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background-color: #fff;
+}
+
+.message-toggle button {
+    background-color: #f1356d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.message-toggle button:hover {
+    background-color: #e0245e;
+}
+
+.message-toggle h1 {
+    font-size: 2rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.message-toggle:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.message-toggle p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-top: 20px;
+}
